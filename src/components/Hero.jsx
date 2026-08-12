@@ -244,7 +244,7 @@ export const Hero = () => {
                 <div className="w-full h-full bg-slate-950 rounded-[22px] overflow-hidden relative group">
                   {/* Photo */}
                   <img
-                    src="/src/assets/images/Apurbo-kumar-barmon.png"
+                    src="src/assets/images/Apurbo-kumar-barmon.png"
                     alt="Apurbo Kumar Barmon - React & Frontend Developer"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
