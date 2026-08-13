@@ -1,4 +1,6 @@
 import React, { useState, useEffect } from "react";
+import apurboImage from "../assets/images/Apurbo-kumar-barmon.png";
+
 import { motion } from "motion/react";
 import {
   FileText,
@@ -244,7 +246,7 @@ export const Hero = () => {
                 <div className="w-full h-full bg-slate-950 rounded-[22px] overflow-hidden relative group">
                   {/* Photo */}
                   <img
-                    src="src/assets/images/Apurbo-kumar-barmon.png"
+                    src={apurboImage}
                     alt="Apurbo Kumar Barmon - React & Frontend Developer"
                     className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
                   />
