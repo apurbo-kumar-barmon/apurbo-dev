@@ -163,8 +163,7 @@ export const Hero = () => {
                 <Send className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 <span>{UI_TRANSLATIONS.btnHireMe[lang]}</span>
               </button>
-
-              {/* View Projects Button */}
+              View Projects Button
               <button
                 onClick={() => scrollTo("projects")}
                 className="px-6 py-3.5 rounded-xl bg-slate-900/80 hover:bg-slate-800/90 border border-slate-700 hover:border-cyan-400/60 text-slate-200 font-semibold text-sm transition-all flex items-center space-x-2 active:scale-95 group"
@@ -172,7 +171,6 @@ export const Hero = () => {
                 <Code className="w-4 h-4 text-cyan-400 group-hover:rotate-12 transition-transform" />
                 <span>{UI_TRANSLATIONS.btnViewProjects[lang]}</span>
               </button>
-
               {/* Download Resume Button */}
               <button
                 onClick={() => scrollTo("resume")}
