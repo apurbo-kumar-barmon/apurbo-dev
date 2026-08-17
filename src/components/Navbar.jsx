@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import {
-  Code2,
   Moon,
   Sun,
   Languages,
@@ -99,11 +98,6 @@ export const Navbar = () => {
             onClick={() => scrollTo("hero")}
             className="flex items-center space-x-3 group focus:outline-none"
           >
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 via-purple-600 to-cyan-400 p-[2px] shadow-[0_0_15px_rgba(59,130,246,0.4)] group-hover:shadow-[0_0_22px_rgba(6,182,212,0.6)] transition-all">
-              <div className="w-full h-full bg-slate-900 rounded-[10px] flex items-center justify-center">
-                <Code2 className="w-5 h-5 text-cyan-400 group-hover:rotate-12 transition-transform duration-300" />
-              </div>
-            </div>
             <div className="text-left">
               <span className="text-lg font-bold font-mono tracking-tight text-slate-100 dark:text-slate-100 text-slate-900 group-hover:text-cyan-400 transition-colors">
                 Apurbo<span className="text-cyan-400">.dev</span>
