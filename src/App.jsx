@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { ThemeProvider } from "./context/ThemeContext";
 import { SoundProvider } from "./context/SoundContext";
 import { LoadingScreen } from "./components/LoadingScreen";
@@ -104,6 +105,7 @@ export default function App() {
     <ThemeProvider>
       <SoundProvider>
         <PortfolioApp />
+        <Analytics />
       </SoundProvider>
     </ThemeProvider>
   );
