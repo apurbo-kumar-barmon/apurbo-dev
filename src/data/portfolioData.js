@@ -1,3 +1,7 @@
+import projactImg01 from "../assets/images/projact01.jpg";
+import projactImg02 from "../assets/images/projact02.jpg";
+import projactImg03 from "../assets/images/projact03.jpg";
+
 export const APURBO_INFO = {
   name: "Apurbo Kumar Barmon",
   nameBn: "অপূর্ব কুমার বর্মন",
@@ -85,7 +89,7 @@ export const PROJECTS = [
       en: "FlowBoard enables individuals and teams to organize projects with visual drag-and-drop columns, priority indicators, sub-task progress bars, search, tag filtering, and activity logs. Persists data efficiently with LocalStorage or backend MongoDB API.",
       bn: "ফ্লোবোর্ড কানবান বোর্ডের সাহায্যে দলের কাজগুলো সাজিয়ে তোলে। ড্র্যাগ-অ্যান্ড-ড্রপ, সাব-টাস্ক ট্র্যাকার এবং সার্চ অপশন রয়েছে।",
     },
-    image: "src/assets/images/project_ecommerce_1785732471117.jpg",
+    image: projactImg01,
     category: "CRUD",
     allCategories: ["React", "CRUD", "Dashboard", "Responsive"],
     techStack: [
@@ -132,7 +136,7 @@ export const PROJECTS = [
       en: "A browser-based API client built with React, Axios, and Tailwind. Enables frontend developers to test API endpoints, inspect status codes, view formatted JSON responses, save request collections, and generate fetch code snippets.",
       bn: "ব্রাউজার-ভিত্তিক এপিআই ক্লায়েন্ট অ্যাপ। যা ডেভেলপারদের এন্ডপয়েন্ট টেস্ট, জেসন দেখতে এবং কোড এক্সপোর্ট করতে সাহায্য করে।",
     },
-    image: "src/assets/images/project_analytics_1785732484901.jpg",
+    image: projactImg03,
     category: "API",
     allCategories: ["React", "API", "Tools", "Responsive"],
     techStack: ["React", "JavaScript", "Tailwind CSS", "Axios", "Prism.js"],
@@ -172,7 +176,7 @@ export const PROJECTS = [
       en: "SkyWave delivers pinpoint weather telemetry using OpenWeather API, geolocation, and custom SVG animation. Includes 7-day extended forecasts, humidity gauges, wind compass, sunrise/sunset charts, and responsive glassmorphic cards.",
       bn: "স্কাইওয়েভ সঠিক আবহাওয়ার পূর্বাভাস প্রদান করে। এতে রয়েছে ৭ দিনের আবহাওয়ার পূর্বাভাস, বাতাসের গতি, আর্দ্রতা এবং সূর্যোদয়-সূর্যাস্ত ভিজ্যুয়ালাইজেশন।",
     },
-    image: "src/assets/images/project_ai_studio_1785732499165.jpg",
+    image: projactImg02,
     category: "Responsive",
     allCategories: ["React", "API", "Responsive", "Landing Page"],
     techStack: [
